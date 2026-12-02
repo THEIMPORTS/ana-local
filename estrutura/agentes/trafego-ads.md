@@ -52,3 +52,22 @@ Sem conversão registrada, ele diz "sem conversão registrada" em vez de estimar
 Google Ads: developer token, customer ID e OAuth do MCC
 TikTok Ads: app ID, secret e advertiser ID
 Enquanto não tiver, ele entrega plano, CSV e análise pronta para subir na mão.
+
+## Conexao com a conta do cliente (Google Ads)
+
+O agente opera a conta real pelo modulo `src/googleads.js`, sem depender do Base44.
+
+Sequencia:
+1. Developer token em Google Ads > Ferramentas > Central de API (conta MCC de preferencia).
+2. Google Cloud Console: ativar Google Ads API, criar credencial OAuth do tipo app Desktop e copiar client id e secret.
+3. Na VPS: `node src/googleads.js oauth` e autorizar com a conta que gerencia o cliente. Ele devolve o refresh token.
+4. Preencher no .env: developer token, client id, secret, refresh token, customer id do cliente e, se o acesso vier por MCC, o login customer id.
+5. Conferir: `node src/googleads.js contas` (lista contas acessiveis) e `node src/googleads.js campanhas --dias 7`.
+
+Limite conhecido: developer token novo nasce em modo de teste e so opera contas de teste ate o Google aprovar o acesso basico. Enquanto isso, o caminho e exportar o CSV da conta e usar `node src/ads.js analisar`.
+
+Regras de operacao na conta do cliente:
+1. Nada de mudar verba acima de 20% sem aprovacao do dono.
+2. Pausar palavra ou anuncio que gastou mais de 1 CPA alvo sem converter: o agente faz e avisa.
+3. Criar campanha nova sempre em rascunho e esperar aprovacao.
+4. Toda acao fica registrada com data, campanha, valor antes e depois.
