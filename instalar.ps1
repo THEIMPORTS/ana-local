@@ -30,9 +30,9 @@ node src/teste.js
 
 Write-Host ""
 Write-Host "======================================================" -ForegroundColor Cyan
-Write-Host "Pronto. Falta um passo: coloque sua chave da OpenAI no .env"
+Write-Host "Pronto. Falta um passo: escolher o modelo (tem opcao gratis)"
 Write-Host ""
-Write-Host "  abra o arquivo .env e preencha: OPENAI_API_KEY=sk-..."
+Write-Host "  powershell -ExecutionPolicy Bypass -File deploy/ativar-modelo-gratis.ps1"
 Write-Host ""
 Write-Host "Depois rode:"
 Write-Host "  node src/index.js      -> conversar no terminal"

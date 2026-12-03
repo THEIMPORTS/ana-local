@@ -1,5 +1,8 @@
 # Ana Local — a Ana da ANATECH MG no seu computador
 
+> **Comecando do zero, no seu notebook e sem gastar?** Siga o GUIA-COMPLETO.md. Ele tem as 6 fases, com teste em cada uma, e a tabela do que substitui cada recurso do Base44.
+
+
 Roda no seu PC, com a **sua chave da OpenAI**, sem Base44 no meio. Conversa no terminal e no WhatsApp.
 
 ## O que vem junto
