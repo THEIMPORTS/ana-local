@@ -31,7 +31,7 @@ const CHECK = {
 
 function arg(nome, padrao = '') {
   const i = process.argv.indexOf('--' + nome);
-  return i > 0 ? process.argv[i + 1] : padrao;
+  return i >= 0 ? process.argv[i + 1] : padrao;
 }
 
 function carregar(nome) {
