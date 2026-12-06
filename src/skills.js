@@ -8,6 +8,7 @@ const RAIZ = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 function candidatos() {
   return [
     path.join(RAIZ, 'skills'),
+    path.join(RAIZ, 'skills-ecc'),
     path.join(RAIZ, '.agents', 'skills'),
     path.join(process.env.HOME || '', '.ana', 'skills')
   ].filter(p => fs.existsSync(p));

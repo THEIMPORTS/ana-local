@@ -12,7 +12,7 @@ planner, architect, code-reviewer, security-reviewer, tdd-guide, build-error-res
 
 `/plan`, `/tdd`, `/code-review`, `/security`, `/build-fix`, `/e2e`, `/refactor-clean`, `/quality-gate`, `/checkpoint`.
 
-**31 skills** em `skills/`, lidas pelo motor da Ana (`/skills` lista) e pelos agentes:
+**31 skills** em `skills-ecc/`, lidas pelo motor da Ana (`/skills` lista) e pelos agentes:
 
 tdd-workflow, coding-standards, security-review, api-design, backend-patterns, frontend-patterns, react-patterns, typescript-patterns, python-patterns, python-testing, postgres-patterns, database-migrations, docker-patterns, error-handling, git-workflow, verification-loop, e2e-testing, codebase-onboarding, deployment-patterns, cost-tracking, prompt-caching-strategy, seo, marketing-campaign, content-engine, article-writing, brand-voice, lead-intelligence, social-publisher, data-scraper-agent, deep-research, email-ops.
 

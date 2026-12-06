@@ -3,12 +3,12 @@
   "default_agent": "build",
   "instructions": [
     "AGENTS.md",
-    "skills/coding-standards/SKILL.md",
-    "skills/tdd-workflow/SKILL.md"
+    "skills-ecc/coding-standards/SKILL.md",
+    "skills-ecc/tdd-workflow/SKILL.md"
   ],
   "skills": {
     "paths": [
-      "skills"
+      "skills-ecc"
     ]
   },
   "agent": {

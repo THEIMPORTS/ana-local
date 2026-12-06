@@ -7,7 +7,7 @@ $ErrorActionPreference = "Stop"
 $raiz = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $raiz
 
-$pastaSkills = Join-Path $raiz "skills"
+$pastaSkills = Join-Path $raiz "skills-ecc"
 $pastaAgentes = Join-Path $raiz ".opencode\prompts\agents"
 
 if (-not (Test-Path $pastaSkills)) { Write-Host "ERRO: pasta skills nao encontrada. Rode o script dentro da pasta ana-local." -ForegroundColor Red; exit 1 }
@@ -26,7 +26,7 @@ if ($Hermes) {
     New-Item -ItemType Directory -Force -Path (Join-Path $destino "skills\ecc") | Out-Null
     Copy-Item -Recurse -Force (Join-Path $raiz "hermes\rules\ecc\*") (Join-Path $destino "rules\ecc")
     Copy-Item -Force (Join-Path $raiz "hermes\commands\*") (Join-Path $destino "commands")
-    Copy-Item -Recurse -Force (Join-Path $raiz "skills\*") (Join-Path $destino "skills\ecc")
+    Copy-Item -Recurse -Force (Join-Path $raiz "skills-ecc\*") (Join-Path $destino "skills\ecc")
     if (-not (Test-Path (Join-Path $destino "AGENTS.md"))) {
         Copy-Item (Join-Path $raiz "hermes\AGENTS.md") (Join-Path $destino "AGENTS.md")
     }

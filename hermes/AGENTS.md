@@ -6,7 +6,7 @@ Este diretório instala o pacote de agentes e skills do ECC no Hermes, apontando
 
 - `rules/ecc/` — regras de código condensadas.
 - `commands/` — comandos de barra (plan, tdd, code-review, security, build-fix, e2e, refactor-clean, quality-gate, checkpoint).
-- `skills/ecc/` — skills copiadas de `../skills` no momento da instalação.
+- `skills/ecc/` — skills copiadas de `../skills-ecc` no momento da instalação.
 
 ## Instalação
 
